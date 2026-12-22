@@ -221,3 +221,19 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Luxury Wheels - Generated exports
+exports/
+
+# SQLite temporary files
+*.db-journal
+*.db-wal
+*.db-shm
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
