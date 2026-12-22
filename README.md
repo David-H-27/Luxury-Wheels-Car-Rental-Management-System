@@ -180,8 +180,8 @@ The application was developed and tested using Python 3.14.0 on Windows.
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/David-H-27/luxury-wheels-car-rental.git
-cd luxury-wheels-car-rental
+git clone https://github.com/David-H-27/Luxury-Wheels-Car-Rental-Management-System.git
+cd Luxury-Wheels-Car-Rental-Management-System
 ```
 
 Alternatively, download the repository as a ZIP file and extract its contents.
